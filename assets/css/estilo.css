@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-principal: #09090B;
+    --bg-secundario: #18181B;
+    --cor-principal:#F7B733;
+    --cor-secundario:#FC4B1A;
+    --cor-texto:#F4F4F5;
+    --cor-texto-secundario:#A1A1AA;
+
+}
+
+body{
+    background-color: var(--bg-principal);
+    font-family: "Inter", sans-serif;   
+}
+
+header{
+    height: 100px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+header h3{
+    color: var(--cor-texto);
+    font-size: 1.6em;
+}
+
+nav a{
+    color: var(--cor-texto-secundario);
+    font-weight: 500;
+    transition: color 0.6s;
+}
+
+nav a:hover{
+    color: var(--cor-texto);
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.btn{
+    background-color: var(--cor-texto);
+    color: var(--bg-secundario);
+    border-radius: 10px;
+    padding: 15px 20px;
+    border: 2px solid var(--cor-texto);
+}
+
+.btn:hover{
+    background-color: transparent;
+    color: var(--cor-texto);
+}
+
+.banner{
+    min-height: 80vh;
+    background-image: url(../img/sol.png);
+    background-position: bottom center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn-outline{
+    background-color: transparent;
+    color: var(--cor-texto);
+    border-radius: 10px;
+    padding: 15px 20px;
+    border: 2px solid var(--cor-texto);
+    transition: all 0.6s;
+}
+
+.btn-outline:hover{
+    background-color: var(--cor-texto);
+    color: var(--bg-secundario);
+}
+
+.banner h2{
+    color: var(--cor-texto);
+    font-size: 2.5em;
+    font-weight: 900;
+}
+
+.banner h3{
+    color: var(--cor-texto-secundario);
+    font-style: 1.8em;
+    font-weight: 500;
+}
+
+.banner div{
+    margin-top: 20px;
+}
+
+.conheca-app{
+    background-color: var(--bg-secundario);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.conheca-app h3{
+    color: var(--cor-principal);
+    font-size: 0.8em;
+    text-decoration: uppercase;
+}
+
+.conheca-app h1{
+    color: var(--cor-texto);
+    font-size: 1.9em;
+}
+
+.conheca-app p{
+    color: var(--cor-texto-secundario);
+    font-size: 1em;
+    font-weight: 200
+}
+
+.conheca-app div{
+    width: 400px;
+}
+
+footer{
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer h3{
+    color: var(--cor-texto);
+    font-size: 1.2em;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.icones{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icones{
+    color:var(--cor-texto);
+}
+
+@media (max-width: 769px) {
+    .conheca-app img {
+        width: 300px;
+    }
+}
+
+@media (max-width: 426px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+        height: auto;
+    }
+
+    header nav {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .banner img{
+        max-width: 80%;
+    }
+
+    .banner{
+        text-align: center;
+        padding: 10px;
+    }
+
+    .conheca-app{
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .conheca-app img{
+        max-width: 80%;
+    }
+
+    .icones{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 376px) {
+    .conheca-app div{
+        width:100%;
+    }
+}
